@@ -1,4 +1,4 @@
 Welcome to the weewx-ansible wiki!
 
 Table of contents:
-* Releases
+* Current [Releases](https://github.com/blue2cat/weewx-ansible/releases)
